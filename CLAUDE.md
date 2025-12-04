@@ -127,3 +127,35 @@ freq_dict = {1:'YE-JAN', 2:'YE-FEB', ...}
 - numpy
 - matplotlib
 - statsmodels
+
+## Deployment
+
+### GitHub Repository
+- **URL**: https://github.com/jblocher/mgt6534-dcf-1130-2025
+- **Visibility**: Public
+- **Branch**: main
+
+### Streamlit Cloud
+- **App URL**: https://mgt6534-dcf-1130-2025.streamlit.app
+- **Auto-deploys**: On push to main branch
+
+#### To Deploy on Streamlit Cloud:
+1. Go to https://share.streamlit.io
+2. Sign in with GitHub account
+3. Click "New app"
+4. Configure:
+   - Repository: `jblocher/mgt6534-dcf-1130-2025`
+   - Branch: `main`
+   - Main file path: `app.py`
+5. Click "Deploy!"
+
+### Local Development
+```bash
+cd /Users/blocheja/Library/CloudStorage/OneDrive-Vanderbilt/projects/mgt6534/website1130
+pip install -r requirements.txt
+streamlit run app.py
+```
+App runs at: http://localhost:8501
+
+## Version History
+- **2024-12-04**: Initial release with all phases complete (WACC, Historical Analysis, DCF Model)
